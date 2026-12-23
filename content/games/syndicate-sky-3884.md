@@ -15,10 +15,10 @@ cover:
   alt: "Syndicate Sky 3884 screenshot"
   caption: "Syndicate Sky 3884 — retro sci-fi space shooter"
 
-genres: ["Shooter", "Arcade"]
-tags: ["shooter", "arcade", "space-shooter", "sci-fi", "cyberpunk"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+genres: ["Shooter"]
+tags: ["space-shooter", "sci-fi", "cyberpunk", "bullet-frenzy", "boss-fights"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/syndicate-sky-3884"
 operating_system: "Web Browser"
 application_category: "Game"

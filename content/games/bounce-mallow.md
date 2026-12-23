@@ -15,10 +15,10 @@ cover:
   alt: "Bounce Mallow screenshot"
   caption: "Bounce Mallow — endless procedural auto-runner"
 
-genres: ["Platformer", "Arcade"]
-tags: ["platformer", "arcade", "endless-runner", "procedural"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+genres: ["Platformer"]
+tags: ["endless-runner", "procedural", "auto-runner", "jumping", "power-ups"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/bounce-mallow"
 operating_system: "Web Browser"
 application_category: "Game"

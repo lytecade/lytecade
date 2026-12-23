@@ -16,9 +16,9 @@ cover:
   caption: "Ikonoku — Color Sudoku"
 
 genres: ["Puzzle"]
-tags: ["puzzle", "sudoku", "logic", "arcade"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+tags: ["sudoku", "logic", "color-matching", "grid", "strategy"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/ikonoku"
 operating_system: "Web Browser"
 application_category: "Game"

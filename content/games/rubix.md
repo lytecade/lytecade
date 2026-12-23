@@ -16,9 +16,9 @@ cover:
   caption: "Rubix — arcade cube solver"
 
 genres: ["Puzzle"]
-tags: ["puzzle", "rubiks-cube", "3d", "logic"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+tags: ["rubiks-cube", "3d", "spatial", "speedcubing", "time-trial"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/rubix"
 operating_system: "Web Browser"
 application_category: "Game"

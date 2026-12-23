@@ -16,9 +16,9 @@ cover:
   caption: "ThermalBreaker — neon brick breaker"
 
 genres: ["Arcade"]
-tags: ["arcade", "brick-breaker", "neon", "retro"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+tags: ["brick-breaker", "retro", "neon", "paddle", "waves"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/thermal-breaker"
 operating_system: "Web Browser"
 application_category: "Game"

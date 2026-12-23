@@ -15,10 +15,10 @@ cover:
   alt: "Flash Panic screenshot"
   caption: "Flash Panic — arcade memory match"
 
-genres: ["Puzzle", "Arcade"]
-tags: ["puzzle", "arcade", "memory", "card-game"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+genres: ["Puzzle"]
+tags: ["memory", "card-game", "matching", "timed", "brain-teaser"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/flash-panic"
 operating_system: "Web Browser"
 application_category: "Game"

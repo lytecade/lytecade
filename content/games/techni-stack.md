@@ -16,9 +16,9 @@ cover:
   caption: "TechniStack — Tower stacker"
 
 genres: ["Arcade"]
-tags: ["arcade", "stacker", "timing", "neon"]
-developer: "LyteCade"
-engine: "HTML5 Canvas / Vanilla JS"
+tags: ["stacker", "timing", "precision", "neon", "high-score"]
+developer: ""
+engine: "HTML5"
 repo_url: "https://github.com/lytecade/techni-stack"
 operating_system: "Web Browser"
 application_category: "Game"
