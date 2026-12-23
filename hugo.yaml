@@ -18,10 +18,11 @@ taxonomies:
   tag: tags
 
 params:
-  subtitle: "Free & Source-Available HTML5 Games"
-  description: "LyteCade is a curated collection of fun, interactive, and completely free-to-play source-available HTML5 games."
-  tagline: "LyteCade is a curated collection of HTML5 games dedicated to providing a truly ad-free and purchase-free gaming experience."
+  subtitle: "Free-to-Play HTML5 Games"
+  description: "LyteCade is a curated collection of fun, interactive, and completely free-to-play HTML5 games you can play instantly in your browser on desktop or mobile."
+  tagline: "Discover a curated collection of free-to-play HTML5 games crafted for instant browser enjoyment on desktop or mobile—with no downloads, accounts, ads, or paywalls."
   use_logo: true
+  show_hero_cta: false
   logo: "logo.webp"
   logo_text: ""
   og_image: "logo.webp"
@@ -30,18 +31,18 @@ params:
 
 menus:
   main:
-    - name: Home
-      url: "/"
-      weight: 10
     - name: Games
       url: "/#games"
-      weight: 20
+      weight: 10
     - name: About
       url: "/#about"
-      weight: 30
+      weight: 20
     - name: GitHub
       url: "https://github.com/lytecade"
-      weight: 40
+      weight: 30
+      params:
+        icon: "fa-brands fa-github"
+        icon_only: true
 
 cascade:
   - build:
