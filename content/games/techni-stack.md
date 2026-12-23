@@ -30,6 +30,12 @@ controls:
 
 ## About this game
 
-TechniStack is an arcade tower-stacking game styled with neon Arne16 visuals and particle slice effects. Each new slab slides back and forth above your tower—drop it at the right instant to align with the block underneath.
+TechniStack is an arcade tower-stacking game styled with neon Sweetie 16 visuals and particle slice effects. Each new slab slides back and forth above your tower—drop it at the right instant to align with the block underneath.
 
 Any overhanging edge is sliced off, shrinking your landing surface for the next drop. Score one point per stacked block and beat your persistent browser high score before a block misses completely.
+
+## Color Palette
+
+This game strictly uses the **Sweetie 16** palette (16 colors) from [Lospec](https://lospec.com/palette-list/sweetie-16):
+
+`#1a1c2c`, `#5d275d`, `#b13e53`, `#ef7d57`, `#ffcd75`, `#a7f070`, `#38b764`, `#257179`, `#29366f`, `#3b5dc9`, `#41a6f6`, `#73eff7`, `#f4f4f4`, `#94b0c2`, `#566c86`, `#333c57`

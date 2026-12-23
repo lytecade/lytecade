@@ -31,6 +31,12 @@ controls:
 
 ## About this game
 
-Syndicate Sky 3884 is an arcade space shooter inspired by *1942*, built with an 800×800 HTML5 Canvas, CRT scanline aesthetic, and the Arne16 palette. Blast through escalating waves of hostile corporate fleets while weaving through relentless bullet patterns.
+Syndicate Sky 3884 is an arcade space shooter inspired by *1942*, built with an 800×800 HTML5 Canvas, CRT scanline aesthetic, and the Chasm palette. Blast through escalating waves of hostile corporate fleets while weaving through relentless bullet patterns.
 
 Chain enemy kills for score multipliers, collect weapon upgrades, shields, and extra lives, and prepare for powerful syndicate boss encounters every fifth wave.
+
+## Color Palette
+
+This game strictly uses the **Chasm** palette (22 colors) from [Lospec](https://lospec.com/palette-list/chasm):
+
+`#85daeb`, `#5fc9e7`, `#5fa1e7`, `#5f6ee7`, `#4c60aa`, `#444774`, `#32313b`, `#463c5e`, `#5d4776`, `#855395`, `#ab58a8`, `#ca60ae`, `#f3a787`, `#f5daa7`, `#8dd894`, `#5dc190`, `#4ab9a3`, `#4593a5`, `#5efdf7`, `#ff5dcc`, `#fdfe89`, `#ffffff`
