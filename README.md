@@ -1,12 +1,25 @@
 # LyteCade
 
-### **Welcome to the Source-Available HTML5 Games Showcase!**  
-Explore a curated collection of fun, interactive, and completely free-to-play HTML5 games! This site is dedicated to showcasing high-quality source-available games built using the latest HTML5 technologies, making them accessible across a wide range of devices and platforms. 
+**LyteCade** is a curated showcase of free-to-play HTML5 browser games built for instant, distraction-free enjoyment on desktop and mobile devices.
 
-#### **What you can expect:**
-- **A variety of game genres**: From action-packed adventures to brain-teasing puzzles, there's something for every type of gamer.
-- **Source-available code**: All games featured here are source available on GitHub, so you can browse the code under the hood (all rights reserved).
-- **Cross-platform support**: Play directly in your browser, on any device, without the need for additional plugins or downloads.
+## Highlights
 
-This is a work in progress. More coming soon!
+- **Free-to-Play & Ad-Free:** Jump straight into every game with no downloads, installations, accounts, ads, or paywalls.
+- **Instant Browser Play:** Every title runs natively in modern browsers using HTML5 technology for fast load times and smooth performance.
+- **Cross-Platform Support:** Play comfortably with keyboard, mouse, or touch controls across desktops, tablets, and phones.
+- **Diverse Game Library:** Browse handcrafted titles across **Arcade**, **Platformer**, **Puzzle**, and **Shooter** genres.
 
+## Built With
+
+- [Hugo](https://gohugo.io/) static site generator
+- [LyteStoa](https://github.com/dylanhernandez/lytestoa) Hugo theme (via Hugo Modules)
+
+## Local Preview
+
+To preview the site locally:
+
+```bash
+hugo serve
+```
+
+> More games are on the way—check back as the collection continues to grow!
