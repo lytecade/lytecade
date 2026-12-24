@@ -5,7 +5,7 @@ date: 2026-11-23T12:00:00-05:00
 draft: false
 weight: 2
 description: "Flash Panic is an HTML5 arcade memory-match card game built with Canvas and the Comfort44s palette."
-summary: "Match all 8 pairs of colored shapes on a 4×4 grid of flash cards before the 5-minute timer runs out."
+summary: "Match all 8 pairs of colored shapes on a 4×4 grid across Beginner (5-min), Pro (45s), and Best Time modes."
 
 playable: true
 aspect_ratio: "16/9"
@@ -24,16 +24,17 @@ operating_system: "Web Browser"
 application_category: "Game"
 
 controls:
-  - "Press any key, click, or tap on the title screen to start."
-  - "**Click / Tap** a card to flip it."
-  - "**Arrow Keys** to move the selection cursor across the grid and **Enter** to flip."
+  - "Press any key, click, or tap on the title screen to open difficulty selection."
+  - "Choose **Beginner** (5:00), **Pro** (45s), or **Best Time** (no time limit) with **Arrow Keys + Enter**, **1–3**, or **Click / Tap**."
+  - "**Click / Tap** a card to flip it, or use **Arrow Keys + Enter**."
+  - "**Esc** or the HUD **MODES** button returns to difficulty selection."
 ---
 
 ## About this game
 
 Flash Panic is a fast-paced memory match flash card game rendered on HTML5 Canvas using the Comfort44s color palette. At the start of each round, all 16 cards are revealed briefly for 3 seconds before flipping face down.
 
-Flip pairs of cards to match all 8 unique shape and color combinations before the 5-minute timer expires. Every remaining second boosts your final score while missed pairs apply a small penalty.
+Pick from three difficulty modes to match all 8 unique shape and color combinations: **Beginner** (classic 5-minute countdown), **Pro** (fast 45-second sprint), or **Best Time** (untimed stopwatch where you solve as fast as possible to earn a calculated score and beat your saved personal best).
 
 ## Color Palette
 
