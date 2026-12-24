@@ -24,7 +24,7 @@ operating_system: "Web Browser"
 application_category: "Game"
 
 controls:
-  - "Press **Space** or **Enter** (desktop) or **tap / click** (mobile) to jump and start."
+  - "Press **Space** or **Enter** (desktop) or **tap / click** (mobile) to jump, spend a stored **Chocolate Bar** to double jump mid-air, and start."
   - "Press **Esc** or tap the top-right **Pause** button to pause; press **Esc** / **Enter** to resume."
   - "Press **Q** (or tap **QUIT**) while paused to return to the title screen."
 ---
@@ -33,7 +33,7 @@ controls:
 
 Bounce Mallow is an endless procedural auto-runner platformer built from scratch with HTML5 Canvas and vanilla JavaScript. You play as an animated marshmallow running forward automatically—timing your jumps is everything.
 
-The world generates ahead of the camera in chunks with guaranteed reachable floating rock platforms, forged steel spikes, patrolling armored spike bugs, and rare Espresso Cup and Chamomile Flower speed powerups. Distance traveled in meters is tracked live, with your personal best saved locally in your browser.
+The world generates ahead of the camera in chunks with guaranteed reachable floating rock platforms, forged steel spikes, patrolling armored spike bugs, rare Espresso Cup and Chamomile Flower speed powerups, and collectible **Chocolate Bars**. You can store up to **3** Chocolate Bars at once and press jump again mid-air to spend one for a double jump. Distance traveled in meters is tracked live, with your personal best saved locally in your browser.
 
 ## Color Palette
 
