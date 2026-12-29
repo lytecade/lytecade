@@ -19,6 +19,7 @@ genres: ["Shooter"]
 tags: ["space-shooter", "sci-fi", "cyberpunk", "bullet-frenzy", "boss-fights"]
 developer: ""
 engine: "HTML5"
+version: "v0.2.1"
 repo_url: "https://github.com/lytecade/syndicate-sky-3884"
 operating_system: "Web Browser"
 application_category: "Game"

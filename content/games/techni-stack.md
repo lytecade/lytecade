@@ -19,6 +19,7 @@ genres: ["Arcade"]
 tags: ["stacker", "timing", "precision", "neon", "high-score"]
 developer: ""
 engine: "HTML5"
+version: "v0.2.0"
 repo_url: "https://github.com/lytecade/techni-stack"
 operating_system: "Web Browser"
 application_category: "Game"

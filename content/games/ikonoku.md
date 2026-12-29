@@ -19,6 +19,7 @@ genres: ["Puzzle"]
 tags: ["sudoku", "logic", "color-matching", "grid", "strategy"]
 developer: ""
 engine: "HTML5"
+version: "v0.2.0"
 repo_url: "https://github.com/lytecade/ikonoku"
 operating_system: "Web Browser"
 application_category: "Game"

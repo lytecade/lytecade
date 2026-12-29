@@ -19,6 +19,7 @@ genres: ["Platformer"]
 tags: ["endless-runner", "procedural", "auto-runner", "jumping", "power-ups"]
 developer: ""
 engine: "HTML5"
+version: "v0.4.0"
 repo_url: "https://github.com/lytecade/bounce-mallow"
 operating_system: "Web Browser"
 application_category: "Game"
