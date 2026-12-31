@@ -19,7 +19,7 @@ genres: ["Puzzle"]
 tags: ["memory", "card-game", "matching", "timed", "brain-teaser"]
 developer: ""
 engine: "HTML5"
-version: "v0.3.0"
+version: "v0.3.1"
 repo_url: "https://github.com/lytecade/flash-panic"
 operating_system: "Web Browser"
 application_category: "Game"
