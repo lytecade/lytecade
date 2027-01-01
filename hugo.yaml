@@ -12,6 +12,8 @@ module:
       target: content/play
     - source: static
       target: static
+    - source: assets
+      target: assets
 
 taxonomies:
   genre: genres

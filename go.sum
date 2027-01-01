@@ -14,3 +14,5 @@ github.com/dylanhernandez/lytestoa v1.1.1 h1:+A/wato3IfjKLY02HY2Z6KZn3Rq5XBJikqC
 github.com/dylanhernandez/lytestoa v1.1.1/go.mod h1:WHQ8HvnL28DZTgbHjMc0mY10I3FqiTTxb+OborK2AAY=
 github.com/dylanhernandez/lytestoa v1.2.0 h1:BQR7LymIz0ioxjW5GJkAJAJr4/b87girrhdgfma8Q28=
 github.com/dylanhernandez/lytestoa v1.2.0/go.mod h1:WHQ8HvnL28DZTgbHjMc0mY10I3FqiTTxb+OborK2AAY=
+github.com/dylanhernandez/lytestoa v1.3.0 h1:iA6mzFe4rZIF9guPF/6fOP+MTRtT1WPZ2lndoKWy9k8=
+github.com/dylanhernandez/lytestoa v1.3.0/go.mod h1:WHQ8HvnL28DZTgbHjMc0mY10I3FqiTTxb+OborK2AAY=
