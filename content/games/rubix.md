@@ -30,7 +30,7 @@ genres: ["Puzzle"]
 tags: ["rubiks-cube", "3d", "spatial", "speedcubing", "time-trial"]
 developer: ""
 engine: "HTML5"
-version: "v0.2.0"
+version: "v0.2.1"
 repo_url: "https://github.com/lytecade/rubix"
 operating_system: "Web Browser"
 application_category: "Game"
