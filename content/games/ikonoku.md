@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_ikonoku.webp"
-  alt: "Ikonoku screenshot"
+  image: "/images/games/ikonoku/cover.webp"
+  alt: "Ikonoku Medium difficulty 9x9 color Sudoku board"
   caption: "Ikonoku — Color Sudoku"
+
+screenshots:
+  - image: "/images/games/ikonoku/screenshot-1.webp"
+    alt: "Ikonoku Easy board with 51 filled cells and color palette selector"
+    caption: "Easy mode board with the 9-color Resurrect 64 palette"
+  - image: "/images/games/ikonoku/screenshot-2.webp"
+    alt: "Ikonoku Medium board with 36 filled cells"
+    caption: "Medium difficulty balances visual clues across 3×3 regions"
+  - image: "/images/games/ikonoku/screenshot-3.webp"
+    alt: "Ikonoku Hard puzzle board with 26 filled cells"
+    caption: "Hard mode challenges pure visual Sudoku logic"
 
 genres: ["Puzzle"]
 tags: ["sudoku", "logic", "color-matching", "grid", "strategy"]

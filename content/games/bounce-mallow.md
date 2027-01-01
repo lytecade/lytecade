@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_bouncemallow.webp"
-  alt: "Bounce Mallow screenshot"
+  image: "/images/games/bounce-mallow/cover.webp"
+  alt: "Bounce Mallow gameplay jumping over a gap toward a floating rock platform"
   caption: "Bounce Mallow — endless procedural auto-runner"
+
+screenshots:
+  - image: "/images/games/bounce-mallow/screenshot-1.webp"
+    alt: "Bounce Mallow leaping toward a floating rock platform at 40 meters"
+    caption: "Mid-air jump approaching a gap and floating rock platform"
+  - image: "/images/games/bounce-mallow/screenshot-2.webp"
+    alt: "Bounce Mallow sprinting across the alpine meadow at 21 meters"
+    caption: "Early run across the alpine meadow with dust puffs"
+  - image: "/images/games/bounce-mallow/screenshot-3.webp"
+    alt: "Bounce Mallow jumping ahead of a deep terrain gap at 55 meters"
+    caption: "Timing leaps ahead of wider terrain gaps"
 
 genres: ["Platformer"]
 tags: ["endless-runner", "procedural", "auto-runner", "jumping", "power-ups"]

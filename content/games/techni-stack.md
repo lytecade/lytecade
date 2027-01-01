@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_technistack.webp"
-  alt: "TechniStack screenshot"
+  image: "/images/games/techni-stack/cover.webp"
+  alt: "TechniStack 12-block neon tower with Perfect x2 streak"
   caption: "TechniStack — Tower stacker"
+
+screenshots:
+  - image: "/images/games/techni-stack/screenshot-1.webp"
+    alt: "TechniStack early stack at score 4 with Perfect x4 streak"
+    caption: "Aligning sliding slabs cleanly builds Perfect streaks"
+  - image: "/images/games/techni-stack/screenshot-2.webp"
+    alt: "TechniStack mid-height tower at score 8 with particle effects"
+    caption: "Precision timing keeps the tower wide as speed climbs"
+  - image: "/images/games/techni-stack/screenshot-3.webp"
+    alt: "TechniStack tall 16-block tower with new high score"
+    caption: "Climbing higher to push your persistent browser high score"
 
 genres: ["Arcade"]
 tags: ["stacker", "timing", "precision", "neon", "high-score"]

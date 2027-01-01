@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_flashpanic.webp"
-  alt: "Flash Panic screenshot"
+  image: "/images/games/flash-panic/cover.webp"
+  alt: "Flash Panic active Beginner round with a matched pentagon pair and circle card flipped"
   caption: "Flash Panic — arcade memory match"
+
+screenshots:
+  - image: "/images/games/flash-panic/screenshot-1.webp"
+    alt: "Flash Panic Beginner mode initial card memorization preview"
+    caption: "Beginner mode reveals all 16 shapes during the 3-second preview"
+  - image: "/images/games/flash-panic/screenshot-2.webp"
+    alt: "Flash Panic cards flipping face down as the Beginner round starts"
+    caption: "Cards flip face down after the preview as the timer begins"
+  - image: "/images/games/flash-panic/screenshot-3.webp"
+    alt: "Flash Panic Pro mode 45-second sprint with cards flipping across the grid"
+    caption: "Pro mode speeds up the challenge with a 45-second countdown"
 
 genres: ["Puzzle"]
 tags: ["memory", "card-game", "matching", "timed", "brain-teaser"]

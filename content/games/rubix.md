@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_rubix.webp"
-  alt: "Rubix screenshot"
+  image: "/images/games/rubix/cover.webp"
+  alt: "Rubix scrambled 3D cube in perspective view"
   caption: "Rubix — arcade cube solver"
+
+screenshots:
+  - image: "/images/games/rubix/screenshot-1.webp"
+    alt: "Rubix cube after rotating slices during an active solve"
+    caption: "Rotate slices directly on the 3D cube to align colors"
+  - image: "/images/games/rubix/screenshot-2.webp"
+    alt: "Rubix cube orbited to inspect the top and side faces"
+    caption: "Full 360° camera orbit reveals every cubie face"
+  - image: "/images/games/rubix/screenshot-3.webp"
+    alt: "Rubix front-facing perspective angle at 10 degrees vertical view"
+    caption: "Adjust vertical and horizontal view sliders while solving"
 
 genres: ["Puzzle"]
 tags: ["rubiks-cube", "3d", "spatial", "speedcubing", "time-trial"]

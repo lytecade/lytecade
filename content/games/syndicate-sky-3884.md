@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "1/1"
 
 cover:
-  image: "/images/tn_syndicatesky.webp"
-  alt: "Syndicate Sky 3884 screenshot"
+  image: "/images/games/syndicate-sky-3884/cover.webp"
+  alt: "Syndicate Sky 3884 spacecraft firing lasers at incoming corporate fleet"
   caption: "Syndicate Sky 3884 — retro sci-fi space shooter"
+
+screenshots:
+  - image: "/images/games/syndicate-sky-3884/screenshot-1.webp"
+    alt: "Syndicate Sky 3884 opening laser barrage in Wave 1"
+    caption: "Opening laser barrage at the start of Wave 1"
+  - image: "/images/games/syndicate-sky-3884/screenshot-2.webp"
+    alt: "Syndicate Sky 3884 mid-combat firing against enemy ships"
+    caption: "Weaving through enemy formations and collecting points"
+  - image: "/images/games/syndicate-sky-3884/screenshot-3.webp"
+    alt: "Syndicate Sky 3884 active combo x2 multiplier during Wave 1"
+    caption: "Chaining kills to build score and combo multipliers"
 
 genres: ["Shooter"]
 tags: ["space-shooter", "sci-fi", "cyberpunk", "bullet-frenzy", "boss-fights"]

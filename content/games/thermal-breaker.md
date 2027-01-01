@@ -11,9 +11,20 @@ playable: true
 aspect_ratio: "16/9"
 
 cover:
-  image: "/images/tn_thermalbreaker.webp"
-  alt: "ThermalBreaker screenshot"
+  image: "/images/games/thermal-breaker/cover.webp"
+  alt: "ThermalBreaker energy ball rebounding toward neon brick wall"
   caption: "ThermalBreaker — neon brick breaker"
+
+screenshots:
+  - image: "/images/games/thermal-breaker/screenshot-1.webp"
+    alt: "ThermalBreaker opening ball launch toward the Wave 1 brick wall"
+    caption: "Launching the energy ball into the Sweetie 16 brick wall"
+  - image: "/images/games/thermal-breaker/screenshot-2.webp"
+    alt: "ThermalBreaker Wave 1 rally with bricks cleared and score 20"
+    caption: "Breaking through the lower rows during Wave 1"
+  - image: "/images/games/thermal-breaker/screenshot-3.webp"
+    alt: "ThermalBreaker active brick-breaking rally with score 30"
+    caption: "Tracking the energy ball as gaps open in the wall"
 
 genres: ["Arcade"]
 tags: ["brick-breaker", "retro", "neon", "paddle", "waves"]
