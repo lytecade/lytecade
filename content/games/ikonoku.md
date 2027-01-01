@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/ikonoku/screenshot-1.webp"
-    alt: "Ikonoku Easy board with 51 filled cells and color palette selector"
-    caption: "Easy mode board with the 9-color Resurrect 64 palette"
+    alt: "Ikonoku Medium difficulty 9x9 board with 36 filled cells and green color swatch selected"
+    caption: "Medium difficulty board with the 9-color Resurrect 64 palette"
   - image: "/images/games/ikonoku/screenshot-2.webp"
-    alt: "Ikonoku Medium board with 36 filled cells"
-    caption: "Medium difficulty balances visual clues across 3×3 regions"
+    alt: "Ikonoku difficulty selection screen showing Easy, Medium, and Hard modes"
+    caption: "Choose between Easy, Medium, and Hard puzzle difficulties"
   - image: "/images/games/ikonoku/screenshot-3.webp"
-    alt: "Ikonoku Hard puzzle board with 26 filled cells"
-    caption: "Hard mode challenges pure visual Sudoku logic"
+    alt: "Ikonoku title screen with glowing logo and nine color blocks"
+    caption: "Title screen with the nine color Sudoku blocks"
 
 genres: ["Puzzle"]
 tags: ["sudoku", "logic", "color-matching", "grid", "strategy"]

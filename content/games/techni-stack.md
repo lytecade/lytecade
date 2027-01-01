@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/techni-stack/screenshot-1.webp"
-    alt: "TechniStack early stack at score 4 with Perfect x4 streak"
-    caption: "Aligning sliding slabs cleanly builds Perfect streaks"
+    alt: "TechniStack 10-block neon tower with sliding slab and sparks"
+    caption: "Stacking the 11th neon slab onto a growing tower"
   - image: "/images/games/techni-stack/screenshot-2.webp"
-    alt: "TechniStack mid-height tower at score 8 with particle effects"
-    caption: "Precision timing keeps the tower wide as speed climbs"
+    alt: "TechniStack Game Over screen with score 10 and new high score over the tower"
+    caption: "Game Over screen displaying your score and high score"
   - image: "/images/games/techni-stack/screenshot-3.webp"
-    alt: "TechniStack tall 16-block tower with new high score"
-    caption: "Climbing higher to push your persistent browser high score"
+    alt: "TechniStack title screen reading Build The Tower"
+    caption: "Title screen inviting you to build the tallest tower"
 
 genres: ["Arcade"]
 tags: ["stacker", "timing", "precision", "neon", "high-score"]

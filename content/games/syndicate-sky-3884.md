@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/syndicate-sky-3884/screenshot-1.webp"
-    alt: "Syndicate Sky 3884 opening laser barrage in Wave 1"
-    caption: "Opening laser barrage at the start of Wave 1"
+    alt: "Syndicate Sky 3884 spacecraft firing lasers at an enemy ship during Wave 1"
+    caption: "Active Wave 1 combat firing lasers at corporate fleet ships"
   - image: "/images/games/syndicate-sky-3884/screenshot-2.webp"
-    alt: "Syndicate Sky 3884 mid-combat firing against enemy ships"
-    caption: "Weaving through enemy formations and collecting points"
+    alt: "Syndicate Sky 3884 Systems Offline game over screen with score 500"
+    caption: "Systems Offline game over screen with score and wave reached"
   - image: "/images/games/syndicate-sky-3884/screenshot-3.webp"
-    alt: "Syndicate Sky 3884 active combo x2 multiplier during Wave 1"
-    caption: "Chaining kills to build score and combo multipliers"
+    alt: "Syndicate Sky 3884 title screen with controls summary and Launch button"
+    caption: "Title screen with control hints and Launch button"
 
 genres: ["Shooter"]
 tags: ["space-shooter", "sci-fi", "cyberpunk", "bullet-frenzy", "boss-fights"]

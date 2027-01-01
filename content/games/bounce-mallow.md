@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/bounce-mallow/screenshot-1.webp"
-    alt: "Bounce Mallow leaping toward a floating rock platform at 40 meters"
-    caption: "Mid-air jump approaching a gap and floating rock platform"
+    alt: "Bounce Mallow running toward a floating Chocolate Bar powerup ahead of steel spikes at 139 meters"
+    caption: "Approaching a collectible Chocolate Bar double-jump powerup"
   - image: "/images/games/bounce-mallow/screenshot-2.webp"
-    alt: "Bounce Mallow sprinting across the alpine meadow at 21 meters"
-    caption: "Early run across the alpine meadow with dust puffs"
+    alt: "Bounce Mallow Game Over screen showing 157 m distance and new best"
+    caption: "Game Over screen tracking run distance and personal best"
   - image: "/images/games/bounce-mallow/screenshot-3.webp"
-    alt: "Bounce Mallow jumping ahead of a deep terrain gap at 55 meters"
-    caption: "Timing leaps ahead of wider terrain gaps"
+    alt: "Bounce Mallow title screen with marshmallow character and alpine backdrop"
+    caption: "Title screen with powerup hints and start prompt"
 
 genres: ["Platformer"]
 tags: ["endless-runner", "procedural", "auto-runner", "jumping", "power-ups"]

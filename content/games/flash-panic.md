@@ -20,11 +20,11 @@ screenshots:
     alt: "Flash Panic Beginner mode initial card memorization preview"
     caption: "Beginner mode reveals all 16 shapes during the 3-second preview"
   - image: "/images/games/flash-panic/screenshot-2.webp"
-    alt: "Flash Panic cards flipping face down as the Beginner round starts"
-    caption: "Cards flip face down after the preview as the timer begins"
+    alt: "Flash Panic Beginner board with all 16 cards face down before any selection"
+    caption: "All 16 cards face down ready for the first match"
   - image: "/images/games/flash-panic/screenshot-3.webp"
-    alt: "Flash Panic Pro mode 45-second sprint with cards flipping across the grid"
-    caption: "Pro mode speeds up the challenge with a 45-second countdown"
+    alt: "Flash Panic title screen showcasing all eight colored shapes"
+    caption: "Title screen previewing all eight card shapes"
 
 genres: ["Puzzle"]
 tags: ["memory", "card-game", "matching", "timed", "brain-teaser"]

@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/thermal-breaker/screenshot-1.webp"
-    alt: "ThermalBreaker opening ball launch toward the Wave 1 brick wall"
-    caption: "Launching the energy ball into the Sweetie 16 brick wall"
+    alt: "ThermalBreaker energy ball shattering neon bricks with Powerup Found burst"
+    caption: "Breaking bricks mid-rally with a newly triggered Overdrive powerup"
   - image: "/images/games/thermal-breaker/screenshot-2.webp"
-    alt: "ThermalBreaker Wave 1 rally with bricks cleared and score 20"
-    caption: "Breaking through the lower rows during Wave 1"
+    alt: "ThermalBreaker Game Over screen showing score 470 and new high score"
+    caption: "Game Over screen displaying final score, wave, and high score"
   - image: "/images/games/thermal-breaker/screenshot-3.webp"
-    alt: "ThermalBreaker active brick-breaking rally with score 30"
-    caption: "Tracking the energy ball as gaps open in the wall"
+    alt: "ThermalBreaker title screen with controls and start prompt"
+    caption: "Title screen with paddle and launch controls"
 
 genres: ["Arcade"]
 tags: ["brick-breaker", "retro", "neon", "paddle", "waves"]

@@ -17,14 +17,14 @@ cover:
 
 screenshots:
   - image: "/images/games/rubix/screenshot-1.webp"
-    alt: "Rubix cube after rotating slices during an active solve"
-    caption: "Rotate slices directly on the 3D cube to align colors"
+    alt: "Rubix 3D cube captured mid-rotation as the top slice twists"
+    caption: "Top slice caught mid-rotation during an active solve"
   - image: "/images/games/rubix/screenshot-2.webp"
-    alt: "Rubix cube orbited to inspect the top and side faces"
-    caption: "Full 360° camera orbit reveals every cubie face"
+    alt: "Rubix view sliders moved to 226 degrees vertical and 248 degrees horizontal"
+    caption: "Vertical and horizontal view sliders rotating the 3D camera"
   - image: "/images/games/rubix/screenshot-3.webp"
-    alt: "Rubix front-facing perspective angle at 10 degrees vertical view"
-    caption: "Adjust vertical and horizontal view sliders while solving"
+    alt: "Rubix title screen featuring the 3D cube and Arcadic Cube Solver subtitle"
+    caption: "Title screen with slice rotation and camera orbit tips"
 
 genres: ["Puzzle"]
 tags: ["rubiks-cube", "3d", "spatial", "speedcubing", "time-trial"]
